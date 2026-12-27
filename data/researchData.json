@@ -1,0 +1,838 @@
+{
+  "meta": {
+    "title": "سجل النشر ونقاط الترقية وبدل التميّز",
+    "owner": "د. الفضل عبدالفتاح",
+    "ownerFull": "د. الفضل أحمد علي عبدالفتاح (Alfadl Abdulfattah, MD, MSc)",
+    "affiliation": "أستاذ مساعد أمراض الجهاز الهضمي — كلية الطب، جامعة جازان",
+    "university": "جامعة جازان",
+    "lastUpdated": "2026-12-27T21:20:00+03:00",
+    "lastUpdatedArabic": "الأحد 27 ديسمبر 2026 — الساعة 9:20 مساءً بتوقيت الرياض",
+    "updateCadence": "أسبوعياً (كل أحد الساعة 9:00 صباحاً بتوقيت الرياض)",
+    "weeklyBadge": "التحديث الأسبوعي: كل أحد الساعة 9:00 صباحاً"
+  },
+  "promotionRules": {
+    "currentRank": "أستاذ مساعد (Assistant Professor)",
+    "targetRank": "أستاذ مشارك (Associate Professor)",
+    "requiredUnits": 4.0,
+    "unitWeights": {
+      "soleAuthor": 1.0,
+      "firstAuthorOfMultiple": 0.5,
+      "coAuthor": 0.25
+    },
+    "note": "وحدات الترقية التقديرية وفق لائحة الترقية الأكاديمية (4 وحدات للترقية إلى أستاذ مشارك: بحث منفرد = 1.00، مؤلف أول من متعدد = 0.50، مؤلف مشارك = 0.25). القرار النهائي للمجلس العلمي بجامعة جازان."
+  },
+  "promotionBaseline": {
+    "recordedUnits": 4.0,
+    "recordedUnitsNote": "مجموع النقاط المدونة للأبحاث الثمانية المنشورة كما في جدول صاحب السجل.",
+    "scieOnlyUnits": 0.25,
+    "scieOnlyNote": "وحدات الأبحاث المنشورة في مجلات SCIE فقط (دراسة الليزر البرازيلية، مؤلف مشارك 0.25).",
+    "publishedCount": 8,
+    "publishedSCIECount": 1,
+    "publishedSCIENote": "دراسة الليزر البرازيلية هي الوحيدة في جدول المنشورات التي ثبت نشرها في مجلة SCIE. يُظهر الناشر جامعة جازان في المرتبة الثانية ضمن الانتساب، ولذلك لم تُحتسب لها بدل وفق الضوابط الحالية."
+  },
+  "stages": [
+    {
+      "key": "decision",
+      "label": "قرار قريب"
+    },
+    {
+      "key": "review",
+      "label": "تحت التحكيم"
+    },
+    {
+      "key": "editor",
+      "label": "لدى المحرر"
+    },
+    {
+      "key": "submitted",
+      "label": "مرفوعة / فحص فني"
+    }
+  ],
+  "quartileGroups": [
+    {
+      "key": "q1",
+      "label": "Q1 / Q1-Q2",
+      "values": [
+        "Q1",
+        "Q1/Q2"
+      ]
+    },
+    {
+      "key": "q2",
+      "label": "Q2 / Q2-Q3",
+      "values": [
+        "Q2",
+        "Q2/Q3"
+      ]
+    },
+    {
+      "key": "q3",
+      "label": "Q3 / Q3-Q4",
+      "values": [
+        "Q3",
+        "Q3/Q4"
+      ]
+    },
+    {
+      "key": "q4",
+      "label": "Q4",
+      "values": [
+        "Q4"
+      ]
+    },
+    {
+      "key": "nonsci",
+      "label": "غير SCIE",
+      "values": [
+        "غير SCIE"
+      ]
+    }
+  ],
+  "submittedPapers": [
+    {
+      "id": "JEP-26-03466",
+      "title": "تجارب أمراض الشرج والمستقيم الحميدة (ClinicalTrials.gov)",
+      "journal": "Journal of Evaluation in Clinical Practice",
+      "publisher": "Wiley",
+      "indexing": "SCIE",
+      "quartile": "Q2/Q3",
+      "route": "$0 اشتراك",
+      "stage": "decision",
+      "statusLabel": "Decision in Progress",
+      "submittedDate": "ديسمبر 2026",
+      "authorship": "منفرد",
+      "projectedPromotionUnits": 1.0,
+      "notes": "قرار وشيك",
+      "isSCIE": true,
+      "stageLabel": "قرار قريب"
+    },
+    {
+      "id": "JCOL-D-26-00099",
+      "title": "ليزر الشق الشرجي (Anal Fissure Laser)",
+      "journal": "Journal of Coloproctology",
+      "publisher": "Thieme",
+      "indexing": "مفهرسة (غير SCIE)",
+      "quartile": "غير SCIE",
+      "route": "$0 اشتراك",
+      "stage": "review",
+      "statusLabel": "Under Review",
+      "submittedDate": "ديسمبر 2026",
+      "authorship": "مشارك",
+      "projectedPromotionUnits": 0.25,
+      "notes": "عند المحكّمين",
+      "isSCIE": false,
+      "stageLabel": "تحت التحكيم"
+    },
+    {
+      "id": "PHOTOB-2026-0116.R2",
+      "title": "ليزر البواسير مع تثبيت الغشاء المخاطي (60 مريضاً)",
+      "journal": "Photobiomodulation, Photomedicine, and Laser Surgery",
+      "publisher": "Sage",
+      "indexing": "SCIE",
+      "quartile": "Q2/Q3",
+      "route": "$0 اشتراك",
+      "stage": "review",
+      "statusLabel": "Under Review (R2)",
+      "submittedDate": "25 ديسمبر 2026",
+      "authorship": "منفرد",
+      "projectedPromotionUnits": 1.0,
+      "notes": "المراجعة الثانية قيد التحكيم؛ جازان أول انتساب",
+      "isSCIE": true,
+      "stageLabel": "تحت التحكيم"
+    },
+    {
+      "id": "Gastro-16868.R0",
+      "title": "مراجعة فيدوليزوماب (Vedolizumab Review)",
+      "journal": "Acta Gastro-Enterologica Belgica",
+      "publisher": "Universa",
+      "indexing": "SCIE",
+      "quartile": "Q3/Q4",
+      "route": "$0 اشتراك",
+      "stage": "editor",
+      "statusLabel": "With Editor in Chief",
+      "submittedDate": "16 ديسمبر 2026",
+      "authorship": "منفرد",
+      "projectedPromotionUnits": 1.0,
+      "notes": "لدى رئيس التحرير",
+      "isSCIE": true,
+      "stageLabel": "لدى المحرر"
+    },
+    {
+      "id": "JGH-26-03676",
+      "title": "سرطان القولون المبكر في السعودية (GBD vs Registry)",
+      "journal": "Journal of Gastroenterology and Hepatology",
+      "publisher": "Wiley",
+      "indexing": "SCIE",
+      "quartile": "Q2",
+      "route": "$0 اشتراك",
+      "stage": "editor",
+      "statusLabel": "Editor Assigned",
+      "submittedDate": "10 ديسمبر 2026",
+      "authorship": "منفرد",
+      "projectedPromotionUnits": 1.0,
+      "notes": "تعيين محرر",
+      "isSCIE": true,
+      "stageLabel": "لدى المحرر"
+    },
+    {
+      "id": "262970208",
+      "title": "إيقاف لقاح BCG وأمراض الأمعاء الالتهابية",
+      "journal": "Scandinavian Journal of Gastroenterology",
+      "publisher": "Taylor & Francis",
+      "indexing": "SCIE",
+      "quartile": "Q3",
+      "route": "$0 اشتراك",
+      "stage": "editor",
+      "statusLabel": "With Editor",
+      "submittedDate": "ديسمبر 2026",
+      "authorship": "منفرد",
+      "projectedPromotionUnits": 1.0,
+      "notes": "تقرير مختصر لدى المحرر",
+      "isSCIE": true,
+      "stageLabel": "لدى المحرر"
+    },
+    {
+      "id": "CSBJ-D-26-01484",
+      "title": "BILE-REVERSAL (العكس النسخي للأحماض الصفراوية)",
+      "journal": "Computational and Structural Biotechnology Journal",
+      "publisher": "Elsevier",
+      "indexing": "SCIE",
+      "quartile": "Q1/Q2",
+      "route": "OA",
+      "stage": "editor",
+      "statusLabel": "With Editor",
+      "submittedDate": "ديسمبر 2026",
+      "authorship": "منفرد",
+      "projectedPromotionUnits": 1.0,
+      "notes": "لدى المحرر",
+      "isSCIE": true,
+      "stageLabel": "لدى المحرر"
+    },
+    {
+      "id": "IJMEDI-D-26-07662",
+      "title": "خريطة أدلة الذكاء الاصطناعي في أمراض الأمعاء الالتهابية",
+      "journal": "International Journal of Medical Informatics",
+      "publisher": "Elsevier",
+      "indexing": "SCIE",
+      "quartile": "Q1",
+      "route": "$0 اشتراك",
+      "stage": "editor",
+      "statusLabel": "With Editor",
+      "submittedDate": "11 ديسمبر 2026",
+      "authorship": "منفرد",
+      "projectedPromotionUnits": 1.0,
+      "notes": "لدى المحرر",
+      "isSCIE": true,
+      "stageLabel": "لدى المحرر"
+    },
+    {
+      "id": "4a464484-d5fa-41f4",
+      "title": "BILE-PREVENT (مراجعة منهجية وتحليل تلوي)",
+      "journal": "Arab Journal of Gastroenterology",
+      "publisher": "Elsevier",
+      "indexing": "SCIE",
+      "quartile": "Q4",
+      "route": "$0 اشتراك",
+      "stage": "editor",
+      "statusLabel": "With Editor",
+      "submittedDate": "17 ديسمبر 2026",
+      "authorship": "منفرد",
+      "projectedPromotionUnits": 1.0,
+      "notes": "لدى المحرر",
+      "isSCIE": true,
+      "stageLabel": "لدى المحرر"
+    },
+    {
+      "id": "PONE-D-26-65787",
+      "title": "GLP-1R Mendelian Randomisation وسلامة الشرج والمستقيم",
+      "journal": "PLOS ONE",
+      "publisher": "PLOS",
+      "indexing": "SCIE",
+      "quartile": "Q1/Q2",
+      "route": "$2,477 عند القبول فقط",
+      "stage": "submitted",
+      "statusLabel": "Submitted to Journal",
+      "submittedDate": "27 ديسمبر 2026",
+      "authorship": "منفرد",
+      "projectedPromotionUnits": 1.0,
+      "notes": "رُفع 27 ديسمبر 8:33 م",
+      "isSCIE": true,
+      "stageLabel": "مرفوعة / فحص فني"
+    },
+    {
+      "id": "PONE-D-26-65786",
+      "title": "Semaglutide والأحداث الضائرة الشرجية (FAERS)",
+      "journal": "PLOS ONE",
+      "publisher": "PLOS",
+      "indexing": "SCIE",
+      "quartile": "Q1/Q2",
+      "route": "$2,477 عند القبول فقط",
+      "stage": "submitted",
+      "statusLabel": "Submitted to Journal",
+      "submittedDate": "27 ديسمبر 2026",
+      "authorship": "منفرد",
+      "projectedPromotionUnits": 1.0,
+      "notes": "رُفع 27 ديسمبر 8:21 م",
+      "isSCIE": true,
+      "stageLabel": "مرفوعة / فحص فني"
+    },
+    {
+      "id": "ACI-2026-12-BSC-0866",
+      "title": "MED-REVERSAL (تقييم تصعيد علامات الخطر بالذكاء الاصطناعي)",
+      "journal": "Applied Clinical Informatics",
+      "publisher": "Thieme",
+      "indexing": "SCIE",
+      "quartile": "Q2/Q3",
+      "route": "$0 اشتراك",
+      "stage": "submitted",
+      "statusLabel": "Submitted / Admin",
+      "submittedDate": "27 ديسمبر 2026",
+      "authorship": "منفرد",
+      "projectedPromotionUnits": 1.0,
+      "notes": "رُفع 27 ديسمبر 7:50 م",
+      "isSCIE": true,
+      "stageLabel": "مرفوعة / فحص فني"
+    },
+    {
+      "id": "#156569",
+      "title": "SHADOW Pharmacology",
+      "journal": "PeerJ",
+      "publisher": "PeerJ",
+      "indexing": "SCIE",
+      "quartile": "Q2",
+      "route": "APC عند القبول فقط",
+      "stage": "submitted",
+      "statusLabel": "Submitted / Technical Check",
+      "submittedDate": "27 ديسمبر 2026",
+      "authorship": "منفرد",
+      "projectedPromotionUnits": 1.0,
+      "notes": "رُفع 27 ديسمبر 7:25 م",
+      "isSCIE": true,
+      "stageLabel": "مرفوعة / فحص فني"
+    },
+    {
+      "id": "PONE-D-26-65771",
+      "title": "روبوتات المحادثة وإرشادات ASCRS لأمراض الشرج الحميدة",
+      "journal": "PLOS ONE",
+      "publisher": "PLOS",
+      "indexing": "SCIE",
+      "quartile": "Q1/Q2",
+      "route": "$2,477 عند القبول فقط",
+      "stage": "submitted",
+      "statusLabel": "Submitted to Journal",
+      "submittedDate": "27 ديسمبر 2026",
+      "authorship": "منفرد",
+      "projectedPromotionUnits": 1.0,
+      "notes": "رُفع 27 ديسمبر 6:28 م",
+      "isSCIE": true,
+      "stageLabel": "مرفوعة / فحص فني"
+    },
+    {
+      "id": "JBI-26-5056",
+      "title": "SADA ORACLE",
+      "journal": "Journal of Biomedical Informatics",
+      "publisher": "Elsevier",
+      "indexing": "SCIE",
+      "quartile": "Q1/Q2",
+      "route": "$0 اشتراك",
+      "stage": "submitted",
+      "statusLabel": "Submitted to Journal",
+      "submittedDate": "27 ديسمبر 2026",
+      "authorship": "منفرد",
+      "projectedPromotionUnits": 1.0,
+      "notes": "رُفع 27 ديسمبر",
+      "isSCIE": true,
+      "stageLabel": "مرفوعة / فحص فني"
+    },
+    {
+      "id": "EJGH-S-26-02616",
+      "title": "تبديل مخرجات تجارب نواسير كرون (PFCD Outcome-Switching)",
+      "journal": "European Journal of Gastroenterology & Hepatology",
+      "publisher": "Wolters Kluwer",
+      "indexing": "SCIE",
+      "quartile": "Q3",
+      "route": "$0 اشتراك",
+      "stage": "submitted",
+      "statusLabel": "Submitted to Journal",
+      "submittedDate": "27 ديسمبر 2026",
+      "authorship": "منفرد",
+      "projectedPromotionUnits": 1.0,
+      "notes": "رُفع 27 ديسمبر",
+      "isSCIE": true,
+      "stageLabel": "مرفوعة / فحص فني"
+    },
+    {
+      "id": "HISC-D-26-05020",
+      "title": "SADA Clinical Memory (ذاكرة القرارات السريرية)",
+      "journal": "Health Information Science and Systems",
+      "publisher": "Springer",
+      "indexing": "SCIE",
+      "quartile": "Q1/Q2",
+      "route": "$0 اشتراك",
+      "stage": "submitted",
+      "statusLabel": "Technical Check",
+      "submittedDate": "ديسمبر 2026",
+      "authorship": "منفرد",
+      "projectedPromotionUnits": 1.0,
+      "notes": "قيد الفحص الفني",
+      "isSCIE": true,
+      "stageLabel": "مرفوعة / فحص فني"
+    },
+    {
+      "id": "MDM-26-1148",
+      "title": "AI-CTC CRC Prevention Microsimulation",
+      "journal": "Medical Decision Making",
+      "publisher": "Sage",
+      "indexing": "SCIE",
+      "quartile": "Q1/Q2",
+      "route": "$0 اشتراك",
+      "stage": "submitted",
+      "statusLabel": "Submitted / Admin",
+      "submittedDate": "ديسمبر 2026",
+      "authorship": "منفرد",
+      "projectedPromotionUnits": 1.0,
+      "notes": "قيد المراجعة الإدارية",
+      "isSCIE": true,
+      "stageLabel": "مرفوعة / فحص فني"
+    },
+    {
+      "id": "9eae7eb1-274a-4d9e",
+      "title": "Magnesium Glycinate وارتباطه بالاكتئاب والجهاز الهضمي",
+      "journal": "Naunyn-Schmiedeberg's Archives of Pharmacology",
+      "publisher": "Springer Nature",
+      "indexing": "SCIE",
+      "quartile": "Q2",
+      "route": "$0 اشتراك",
+      "stage": "submitted",
+      "statusLabel": "Submitted (SNAPP)",
+      "submittedDate": "ديسمبر 2026",
+      "authorship": "منفرد",
+      "projectedPromotionUnits": 1.0,
+      "notes": "قيد المتابعة",
+      "isSCIE": true,
+      "stageLabel": "مرفوعة / فحص فني"
+    },
+    {
+      "id": "a448497f-834b-4042",
+      "title": "السلامة المقارنة لعلاجات IBD المتقدمة (Upadacitinib FAERS)",
+      "journal": "Naunyn-Schmiedeberg's Archives of Pharmacology",
+      "publisher": "Springer Nature",
+      "indexing": "SCIE",
+      "quartile": "Q2",
+      "route": "$0 اشتراك",
+      "stage": "submitted",
+      "statusLabel": "Submitted (SNAPP)",
+      "submittedDate": "ديسمبر 2026",
+      "authorship": "منفرد",
+      "projectedPromotionUnits": 1.0,
+      "notes": "قيد المتابعة",
+      "isSCIE": true,
+      "stageLabel": "مرفوعة / فحص فني"
+    },
+    {
+      "id": "98a7d3e7-09d2-446e",
+      "title": "الميتفورمين واضطرابات الشرج والمستقيم الحميدة",
+      "journal": "Pharmacological Reports",
+      "publisher": "Springer Nature",
+      "indexing": "SCIE",
+      "quartile": "Q2",
+      "route": "$0 اشتراك",
+      "stage": "submitted",
+      "statusLabel": "Submitted (SNAPP)",
+      "submittedDate": "ديسمبر 2026",
+      "authorship": "منفرد",
+      "projectedPromotionUnits": 1.0,
+      "notes": "قيد المتابعة",
+      "isSCIE": true,
+      "stageLabel": "مرفوعة / فحص فني"
+    },
+    {
+      "id": "#156572",
+      "title": "FIBROSIS-SWITCH (بانتظار بناء الـ PDF التلقائي)",
+      "journal": "PeerJ",
+      "publisher": "PeerJ",
+      "indexing": "SCIE",
+      "quartile": "Q2",
+      "route": "APC عند القبول فقط",
+      "stage": "submitted",
+      "statusLabel": "في طابور PDF (معتمد للرفع)",
+      "submittedDate": "27 ديسمبر 2026",
+      "authorship": "منفرد",
+      "projectedPromotionUnits": 1.0,
+      "notes": "مراقبة آلية لإكمال الرفع فور جاهزية PDF",
+      "isSCIE": true,
+      "stageLabel": "مرفوعة / فحص فني"
+    }
+  ],
+  "publishedPapers": [
+    {
+      "number": "1",
+      "title": "فيدوليزوماب والذكاء الاصطناعي",
+      "journal": "PLOS Digital Health",
+      "authorship": "منفرد",
+      "typeYear": "مراجعة · 2026",
+      "kind": "ESCI",
+      "indexLabel": "ESCI · Q1",
+      "indexClass": "",
+      "affiliation": "جازان وحدها",
+      "status": "لا تنطبق الفهرسة",
+      "points": "1.00",
+      "englishTitle": "Optimizing vedolizumab therapy in ulcerative colitis: A critical synthesis of trial evidence and the emerging role of artificial intelligence",
+      "noteHtml": "نُشرت في 5 فبراير 2026. يظهر التصنيف في تخصصي الخدمات الصحية والمعلوماتية الطبية. تستبعد الجامعة ESCI حتى مع ترتيب مرتفع. <a href=\"#s2\">[2]</a>",
+      "doi": "10.1371/journal.pdig.0001208",
+      "doiUrl": "https://doi.org/10.1371/journal.pdig.0001208",
+      "issn": "ISSN 2767-3170",
+      "extra": false,
+      "pointsValue": 1.0
+    },
+    {
+      "number": "2",
+      "title": "تليّف الكبد المرتبط بالقات",
+      "journal": "Annals of African Medicine",
+      "authorship": "الثامن من 10",
+      "typeYear": "سلسلة حالات استعادية · 2026",
+      "kind": "ESCI",
+      "indexLabel": "ESCI · Q3",
+      "indexClass": "",
+      "affiliation": "جازان",
+      "status": "لا تنطبق الفهرسة",
+      "points": "0.25",
+      "englishTitle": "Suspected Khat-associated Cirrhosis: Clinical Characteristics of a 28-patient Case Series from a Khat-endemic Region",
+      "noteHtml": "يسجل PubMed عشرة مؤلفين، وورد تسعة في الصورة. نُشر إلكترونيًا في 1 يوليو 2026 قبل إصدار العدد بحسب السجل المتاح. لم أعتبر سلسلة الحالات تلقائيًا تقرير حالة. <a href=\"#s2\">[2]</a> <a href=\"#s7\">[7]</a>",
+      "doi": "10.4103/aam.aam_313_26",
+      "doiUrl": "https://doi.org/10.4103/aam.aam_313_26",
+      "issn": "ISSN 1596-3519",
+      "extra": false,
+      "pointsValue": 0.25
+    },
+    {
+      "number": "3",
+      "title": "ليزر البواسير في البرازيل",
+      "journal": "Photobiomodulation, Photomedicine, and Laser Surgery",
+      "authorship": "السابع من 9",
+      "typeYear": "دراسة أتراب متعددة المراكز · 2026",
+      "kind": "SCIE",
+      "indexLabel": "SCIE · Q2",
+      "indexClass": "good",
+      "affiliation": "جازان ثانية",
+      "status": "الانتساب عائق",
+      "points": "0.25",
+      "englishTitle": "Laser Hemorrhoidoplasty for Grade III Hemorrhoidal Disease: Safety and Efficacy in a Brazilian Multicenter Retrospective Cohort Study",
+      "noteHtml": "نُشر إلكترونيًا في 15 أكتوبر 2025 وفي عدد مارس 2026، المجلد 44، صفحات 184–192. أورد الناشر Academia do Laser أولًا ثم جامعة جازان لك. يظهر Q2 في إصدارَي 2024 و2025. يتوافق Q3 في الصورة مع بيانات 2025 الأحدث، الصادرة عام 2026. إن خالف الترتيب نسخة النشر النهائية، اعرض النسختين على المجلس العلمي. <a href=\"#s2\">[2]</a> <a href=\"#s3\">[3]</a> <a href=\"#s6\">[6]</a> <a href=\"#s13\">[13]</a>",
+      "doi": "10.1177/25785478251386982",
+      "doiUrl": "https://doi.org/10.1177/25785478251386982",
+      "issn": "ISSN 2578-5478",
+      "extra": false,
+      "pointsValue": 0.25
+    },
+    {
+      "number": "4",
+      "title": "الوعي بسرطان القولون في جازان",
+      "journal": "International Journal of Medicine in Developing Countries",
+      "authorship": "الأول من 10",
+      "typeYear": "دراسة مقطعية · 2025",
+      "kind": "other",
+      "indexLabel": "غير مثبت",
+      "indexClass": "gap",
+      "affiliation": "جازان",
+      "status": "لا دليل على فهرسة مؤهلة",
+      "points": "0.50",
+      "englishTitle": "Knowledge and Awareness of Colorectal Cancer and Risk Factors Among Jazan Populations: A Cross-Sectional Study",
+      "noteHtml": "الاقتباس النهائي 9(10)، صفحات 2375–2386. لم أجد الرقم الدولي في قائمتي 2024 و2025. يذكر دليل المجلات الصحية السعودية عدم الإدراج في Web of Science في سبتمبر 2026. يلزم فحص التشابه مع EAJM-2025-170 قبل اعتبارها دراسة أخرى. <a href=\"#s3\">[3]</a> <a href=\"#s2\">[2]</a> <a href=\"#s8\">[8]</a>",
+      "doi": "10.24911/IJMDC.51-1757577381",
+      "doiUrl": "https://doi.org/10.24911/IJMDC.51-1757577381",
+      "issn": "ISSN 1658-7820",
+      "extra": false,
+      "pointsValue": 0.5
+    },
+    {
+      "number": "5",
+      "title": "مراجعة تقنيات ليزر البواسير",
+      "journal": "World Journal of Surgical Procedures",
+      "authorship": "الأول من 2 بالتشارك",
+      "typeYear": "مراجعة أدلة · 2025",
+      "kind": "other",
+      "indexLabel": "غير مثبت",
+      "indexClass": "gap",
+      "affiliation": "جازان أولًا",
+      "status": "لا دليل على فهرسة مؤهلة",
+      "points": "0.00",
+      "englishTitle": "Laser hemorrhoidoplasty in focus: A modern alternative to conventional surgical techniques for symptomatic hemorrhoids",
+      "noteHtml": "نُشرت في 16 يوليو 2025، وذُكر تساوي المؤلفين في الأولوية. لم أجد الرقم الدولي في قائمتي 2024 و2025. التقديم السابق ACP-25-0081 مرتبط بهذا العنوان. <a href=\"#s3\">[3]</a> <a href=\"#s2\">[2]</a>",
+      "doi": "10.5412/wjsp.v15.i2.109348",
+      "doiUrl": "https://doi.org/10.5412/wjsp.v15.i2.109348",
+      "issn": "ISSN 2219-2832",
+      "extra": false,
+      "pointsValue": 0.0
+    },
+    {
+      "number": "6",
+      "title": "الوعي بالكبد الدهني",
+      "journal": "Cureus",
+      "authorship": "الأول من 10",
+      "typeYear": "دراسة مقطعية · 2024",
+      "kind": "ESCI",
+      "indexLabel": "ESCI · تاريخي",
+      "indexClass": "",
+      "affiliation": "جازان",
+      "status": "مراجعة تاريخية",
+      "points": "0.50",
+      "englishTitle": "Awareness of Non-alcoholic Fatty Liver Disease and Its Determinants in Jazan, Saudi Arabia: A Cross-Sectional Study",
+      "noteHtml": "سبق النشر قرار مايو 2025. الفهرسة التاريخية ESCI ولم تُحتسب في التقدير الحالي. إن كانت لك معاملة سابقة فراجع ضوابط تاريخها مع المجلس. <a href=\"#s4\">[4]</a> <a href=\"#s5\">[5]</a>",
+      "doi": "10.7759/cureus.53111",
+      "doiUrl": "https://doi.org/10.7759/cureus.53111",
+      "issn": "ISSN 2168-8184",
+      "extra": false,
+      "pointsValue": 0.5
+    },
+    {
+      "number": "7",
+      "title": "تنظير الأمعاء والساركوما الوعائية",
+      "journal": "Cureus",
+      "authorship": "منفرد",
+      "typeYear": "تقرير حالة · 2023",
+      "kind": "ESCI",
+      "indexLabel": "ESCI · تاريخي",
+      "indexClass": "",
+      "affiliation": "جازان",
+      "status": "نوع غير مشمول",
+      "points": "1.00",
+      "englishTitle": "Diagnostic and Therapeutic Benefits of Intra-operative Enteroscopy in Epithelioid Angiosarcoma of the Small Intestine",
+      "noteHtml": "تقرير الحالة خارج أنواع المقالات المقبولة في ضوابط 2025. أبقيت النقطة كاملة كما وردت في الصورة، من دون اعتمادها للترقية أو تحويلها إلى نسبة مالية. <a href=\"#s14\">[14]</a> <a href=\"#s4\">[4]</a>",
+      "doi": "10.7759/cureus.34056",
+      "doiUrl": "https://doi.org/10.7759/cureus.34056",
+      "issn": "ISSN 2168-8184",
+      "extra": false,
+      "pointsValue": 1.0
+    },
+    {
+      "number": "8",
+      "title": "التدخين والقهوة وجرثومة المعدة",
+      "journal": "Cureus",
+      "authorship": "الأول من 10",
+      "typeYear": "دراسة مقطعية · 2023",
+      "kind": "ESCI",
+      "indexLabel": "ESCI · تاريخي",
+      "indexClass": "",
+      "affiliation": "جازان",
+      "status": "مراجعة تاريخية",
+      "points": "0.50",
+      "englishTitle": "The Association of Smoking and Coffee Consumption With Occurrence of Upper Gastrointestinal Symptoms in Patients With Active Helicobacter pylori Infection in Jazan City: A Cross-Sectional Study",
+      "noteHtml": "نشر سابق لقرار مايو 2025. تظهر المجلة في أرشيف ESCI. لم أدرج نسبة جديدة أو أحكم على أي حق سابق. <a href=\"#s14\">[14]</a> <a href=\"#s4\">[4]</a>",
+      "doi": "10.7759/cureus.33574",
+      "doiUrl": "https://doi.org/10.7759/cureus.33574",
+      "issn": "ISSN 2168-8184",
+      "extra": false,
+      "pointsValue": 0.5
+    },
+    {
+      "number": "إضافي",
+      "title": "مثبطات IL-23 ونواسير داء كرون",
+      "journal": "Hail Journal of Health Sciences",
+      "authorship": "منفرد بحسب الفهرس",
+      "typeYear": "مراجعة · 2025",
+      "kind": "other",
+      "indexLabel": "غير مثبت",
+      "indexClass": "gap",
+      "affiliation": "تحتاج مطابقة",
+      "status": "خارج الصورة",
+      "points": "—",
+      "englishTitle": "Next-Generation Therapeutics for Perianal Fistulizing Crohn’s Disease: The Anticipated Impact of IL-23 Inhibitors",
+      "noteHtml": "يظهر باسمك في فهرس Ovid، المجلد 7، العدد 2، صفحات 105–111. يحتاج الانتساب إلى مطابقة مع نسخة الناشر. لا يوجد في الجدول الأصلي، ولم أجد دليلًا على SCIE أو SSCI. لم أضف نقاطًا. <a href=\"#s3\">[3]</a> <a href=\"#s2\">[2]</a> <a href=\"#s9\">[9]</a> <a href=\"#s15\">[15]</a>",
+      "doi": "10.4103/hjhs.hjhs_50_25",
+      "doiUrl": "https://doi.org/10.4103/hjhs.hjhs_50_25",
+      "issn": "ISSN 1658-8592",
+      "extra": true,
+      "pointsValue": null
+    }
+  ],
+  "publishedIntro": "أبقيت ترتيب الصورة ونقاطها. أضفت مراجعة حائل في صف مستقل دون نقاط. يخص التقييم طلب بدل النشر وفق قرار 2025، ولا يبتّ في حقوق سابقة أو وحدات الترقية. [1]",
+  "conferenceNoteHtml": "يظهر مُلخّص مؤتمر آخر عام 2018 بعنوان <a href=\"https://doi.org/10.1016/S0016-5085(18)32792-6\" target=\"_blank\" rel=\"noopener noreferrer\">Mo1828</a> في <bdi>Gastroenterology</bdi>، وفصلته عن المقالات الكاملة.",
+  "historicalRecords": [
+    {
+      "id": "109215",
+      "title": "World Journal of Gastrointestinal Pharmacology and Therapeutics",
+      "note": "قبول أولي مشروط بتعديلات في مايو 2025. لم يتأكد القبول النهائي أو عنوان المقال.",
+      "journal": ""
+    },
+    {
+      "id": "EAJM-2025-168",
+      "title": "Liquid Biopsy in Colorectal Cancer: Current Methodologies, Biomarker Strategies, and Clinical Integration",
+      "note": "أعيدت للمؤلف لاستكمال فني في مايو 2025. لم يتأكد ما تلا ذلك.",
+      "journal": "The Eurasian Journal of Medicine"
+    },
+    {
+      "id": "EAJM-2025-170",
+      "title": "Bridging the Awareness–Action Gap in Colorectal Cancer Screening Among Young Adults in Saudi Arabia",
+      "note": "أعيدت لاستكمال فني. العينة وبعض النسب تتطابق مع بحث جازان المنشور في IJMDC. يلزم فحص التداخل قبل أي تقديم آخر.",
+      "journal": "The Eurasian Journal of Medicine"
+    },
+    {
+      "id": "ACP-25-0081",
+      "title": "Laser Hemorrhoidoplasty in Focus: A Modern Alternative to Conventional Surgical Techniques for Symptomatic Hemorrhoids",
+      "note": "رفض سابق، ثم نُشر العنوان نفسه في World Journal of Surgical Procedures. انظر البحث الخامس.",
+      "journal": "Annals of Coloproctology"
+    },
+    {
+      "id": "ACP-25-0083",
+      "title": "Impact of Preoperative Loose Seton Placement on Outcomes of Fistula tract Laser Ablation (FiLaC™) in Complex Anal Fistulas",
+      "note": "رفض تحريري في مايو 2025. لم يتأكد قرار أحدث.",
+      "journal": "Annals of Coloproctology"
+    },
+    {
+      "id": "ACP-25-0077",
+      "title": "Personalized Behavioral Profiling in IBD: Integrating Health Locus of Control and Machine Learning to Predict Non-Adherence in Crohn’s and Ulcerative Colitis",
+      "note": "رفض تحريري في مايو 2025. يلزم مقارنة العينة مع مسودة التحكم الصحي.",
+      "journal": "Annals of Coloproctology"
+    },
+    {
+      "id": "109211",
+      "title": "The Deepening Integration of Artificial Intelligence in Inflammatory Bowel Disease Management: Current Applications, Challenges, and Future Prospects",
+      "note": "رفض فني في مايو 2025. لم يتأكد قرار أحدث.",
+      "journal": "Artificial Intelligence in Gastroenterology"
+    },
+    {
+      "id": "109210",
+      "title": "Optimizing Vedolizumab Use in Ulcerative Colitis: Synthesis of Clinical Trial Evidence and the Role of Artificial Intelligence",
+      "note": "رفض فني سابق. العنوان شديد الشبه بمنشور PLOS. يلزم مقارنة النسختين قبل اعتباره مستقلًا.",
+      "journal": "Artificial Intelligence in Gastroenterology"
+    },
+    {
+      "id": "109209",
+      "title": "Artificial Intelligence in Gastroenterology",
+      "note": "رُفض لعدم اكتمال الملف قبل التحكيم في أغسطس 2025. العنوان غير مثبت.",
+      "journal": ""
+    },
+    {
+      "id": "Research Square · rs-6398034",
+      "title": "Diode Laser Treatment for Grade III Hemorrhoids: With vs Without Mucopexy – A Comparative Analysis",
+      "note": "أفاد Research Square بانتهاء المراجعة لدى المجلة في أبريل 2025. لم يحدد سببًا. يلزم التحقق من صلة العينة بمخطوطة الستين مريضًا.",
+      "journal": "Techniques in Coloproctology"
+    },
+    {
+      "id": "clinpract-3414084",
+      "title": "Knowledge and Awareness of Colorectal Cancer and Risk Factors Among Jazan Populations: A Cross-Sectional Study",
+      "note": "رفض أولي في جهة أخرى. تحقق النشر بعنوان مطابق في IJMDC، المجلد 9، العدد 10. انظر البحث الرابع.",
+      "journal": "Clinics and Practice"
+    }
+  ],
+  "historicalSourceHtml": "المصدر هو <a href=\"https://chatgpt.com/space/page_77de12a4a94c81918379e02c91ebe9ec\">سجل البحث والنشر المؤرخ 25 ديسمبر 2026</a>. تُعبّر القرارات عن آخر الوثائق المتاحة لكل تقديم.",
+  "drafts": [
+    {
+      "title": "ذاكرة القرارات السريرية في اللقاءات الثنائية اللغة",
+      "note": "مسودة تجارب محاكاة، لم أجد إشعار تقديم. مراجعة نتائج الاختبار المستقل والمقارنة مع النماذج الأخرى.",
+      "tag": "SADA Clinical Memory"
+    },
+    {
+      "title": "توافق نتائج تجارب نواسير كرون مع التسجيل المسبق",
+      "note": "مسودة وتحليل أولي للسجلات. مراجعة تاريخ تسجيل المخرجات قبل مطابقتها بالنشر.",
+      "tag": "PFCD"
+    },
+    {
+      "title": "الشق الشرجي بعد جراحة البواسير",
+      "note": "مسودة. التأكد من بيانات المصدر والمستند الأخلاقي.",
+      "tag": "Laser + Methylene Blue"
+    },
+    {
+      "title": "تحديث إرشادات أمراض الأمعاء ومقارنة النماذج اللغوية",
+      "note": "بروتوكول. تثبيت الإرشادات المرجعية ونتائج التقييم الفعلية.",
+      "tag": "IBD • LLM"
+    },
+    {
+      "title": "التحكم الصحي والالتزام الدوائي في أمراض الأمعاء",
+      "note": "مسودة قد تتقاطع مع ACP-25-0077. مطابقة العينة والسؤال قبل احتساب بحث مستقل.",
+      "tag": "IBD • Health Locus of Control"
+    }
+  ],
+  "allowanceRules": {
+    "title": "حاسبة بدل التميّز العلمي — جامعة جازان، مايو 2025",
+    "paragraphs": [
+      "أقرّ مجلس جامعة جازان الضوابط في 22 مايو 2025. يشمل البدل للمستحقين من أعضاء هيئة التدريس السعوديين ومن في حكمهم بحوثًا أصيلة ومراجعات منشورة بصيغتها النهائية، بشرط الارتباط الوظيفي وقت الإنجاز وورود جامعة جازان كأول انتساب للمتقدم، وفهرسة SCIE أو SSCI مع معامل تأثير. [1]",
+      "تؤخذ أفضل فئة مؤهلة من القوائم الصادرة في السنة السابقة لسنة النشر، ويُرجع إلى سنة النشر إذا غابت المجلة عن القائمة السابقة. [1]"
+    ],
+    "categories": [
+      "الفئة أ، أعلى 10% من مجلات التخصص، تمنح 30% للبحث.",
+      "الفئة ب، العُشر التالي، تمنح 20% للبحث.",
+      "الفئة ج، بقية المجلات المؤهلة، تمنح 10% للبحث."
+    ],
+    "note": "طُبّق الفرز على الأدلة المنشورة فقط. يُقسّم البدل بالتساوي بين المساهمين، ويُحسب من راتب الدرجة الأولى للرتبة، والسقف المجمع 100%. لا يتجاوز الصرف للإنجاز الواحد سنتين. يستمر خلال التفرغ العلمي ويتوقف عند الندب أو الإعارة خارج الجامعة. يفصل المجلس العلمي في التفسير. اختيار الفئة يعتمد على الترتيب الفعلي داخل التخصص، فلا يكفي Q1 لاختيار الفئة أ. [1، 10]"
+  },
+  "references": [
+    {
+      "id": "s1",
+      "label": "ضوابط الجامعة، الصفحتان 4 و5",
+      "url": "https://www.jazanu.edu.sa/sites/default/files/2025-09/jaz-mj-jkd5854.pdf#page=4"
+    },
+    {
+      "id": "s2",
+      "label": "جداول JCR الصادرة في يونيو 2025، بيانات 2024",
+      "url": "https://uefiscdi.gov.ro/resource-865584-JCR_2024.iunie2025.pdf"
+    },
+    {
+      "id": "s3",
+      "label": "جداول JCR الصادرة في يونيو 2024، بيانات 2023",
+      "url": "https://uefiscdi.gov.ro/resource-861733-JCR.iunie.2024.pdf"
+    },
+    {
+      "id": "s4",
+      "label": "فهرس ESCI التاريخي 2023",
+      "url": "https://home.izum.si/COBISS/bibliografije/seznami_za_mednarodne_baze/2023/ser-ESCI-tuje.html"
+    },
+    {
+      "id": "s5",
+      "label": "فهرس ESCI التاريخي 2024",
+      "url": "https://home.izum.si/COBISS/bibliografije/seznami_za_mednarodne_baze/2024/ser-ESCI-tuje.html"
+    },
+    {
+      "id": "s6",
+      "label": "ترتيب انتساب المؤلفين لدى Sage",
+      "url": "https://journals.sagepub.com/doi/10.1177/25785478251386982"
+    },
+    {
+      "id": "s7",
+      "label": "مؤلفو دراسة القات في PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42390243/?format=pubmed"
+    },
+    {
+      "id": "s8",
+      "label": "دليل IJMDC الصحي السعودي",
+      "url": "https://shji.org/en/journal/SMJ-054-international-journal-of-medicine-in-developing-countries-ijmdc"
+    },
+    {
+      "id": "s9",
+      "label": "دليل مجلة حائل للعلوم الصحية",
+      "url": "https://shji.org/ar/journal/SMJ-027-hail-journal-of-health-sciences-hjhs"
+    },
+    {
+      "id": "s10",
+      "label": "اللجنة الدائمة لمكافأة التميز",
+      "url": "https://www.jazanu.edu.sa/ar/administration/departments/admmju/standing-committee-excellence-reward"
+    },
+    {
+      "id": "s11",
+      "label": "خدمات المجلس العلمي",
+      "url": "https://www.jazanu.edu.sa/ar/e-services/scientific-council"
+    },
+    {
+      "id": "s12",
+      "label": "أرشيف التصنيفات السنوية",
+      "url": "https://uefiscdi.gov.ro/scientometrie-reviste"
+    },
+    {
+      "id": "s13",
+      "label": "تاريخ تصنيف مجلة الليزر، مصدر ثانوي",
+      "url": "https://researchcloud.net/journal/2578-5478"
+    },
+    {
+      "id": "s14",
+      "label": "فهرس ESCI التاريخي 2022",
+      "url": "https://home.izum.si/COBISS/bibliografije/seznami_za_mednarodne_baze/2022/ser-ESCI-tuje.html"
+    },
+    {
+      "id": "s15",
+      "label": "الفهرس الببليوغرافي لمراجعة IL-23",
+      "url": "https://www.ovid.com/jnls/hjhs/abstract/10.4103/hjhs.hjhs_50_25~next-generation-therapeutics-for-perianal-fistulizing-crohns"
+    }
+  ],
+  "footerNote": "روابط DOI في تفاصيل كل مقال. مصدر نقاط المنشورات هو جدول صاحب السجل، وقد جُمعت القيم الثماني دون تعديل. وحدات الترقية تقديرية والقرار النهائي للمجلس العلمي بجامعة جازان. لم تُقدَّم أي مطالبة مالية."
+}

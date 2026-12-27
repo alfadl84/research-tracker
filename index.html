@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#142f48">
+<title>سجل النشر ونقاط الترقية وبدل التميّز | د. الفضل عبدالفتاح</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23142f48'/%3E%3Cpath d='M16 44V20h8v24zm12 0V28h8v16zm12 0V14h8v30z' fill='%23a3e4d9'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main>
+  <header class="hero" id="top">
+    <div class="meta">
+      <span id="heroOwner">د. الفضل عبدالفتاح · جامعة جازان</span>
+      <span class="badge" id="weeklyBadge">التحديث الأسبوعي: كل أحد الساعة 9:00 صباحاً</span>
+    </div>
+    <h1 id="heroTitle">سجل النشر ونقاط الترقية وبدل التميّز</h1>
+    <p id="heroAff">أستاذ مساعد أمراض الجهاز الهضمي — كلية الطب، جامعة جازان</p>
+    <p class="updated">آخر تحديث: <span id="lastUpdated">—</span></p>
+    <p class="heroNote" id="heroNote"></p>
+    <div class="stats" id="heroStats"></div>
+  </header>
+
+  <nav class="topnav" aria-label="أقسام السجل">
+    <a href="#dashboard">الملخص</a>
+    <a href="#manuscripts">المخطوطات</a>
+    <a href="#promotion">الترقية</a>
+    <a href="#published">المنشورات</a>
+    <a href="#allowance">حاسبة البدل</a>
+    <a href="#archive">الأرشيف</a>
+    <a href="#sources">المراجع</a>
+    <button type="button" id="print" class="printBtn">طباعة السجل</button>
+  </nav>
+
+  <div id="loadError" class="panel error" hidden>تعذّر تحميل بيانات السجل. حدّث الصفحة أو تحقق من ملف البيانات.</div>
+  <noscript><p class="panel">يتطلب هذا السجل تفعيل JavaScript لعرض البيانات التفاعلية.</p></noscript>
+
+  <section id="dashboard" class="sec">
+    <h2>لوحة الملخص</h2>
+    <p class="sub">تُفصل الوحدات المنشورة الموثقة عن الوحدات المتوقعة في المخطوطات النشطة. الأرقام تُحسب مباشرة من ملف البيانات الأسبوعي.</p>
+    <div class="kpis" id="kpis"></div>
+    <div class="charts">
+      <section class="panel">
+        <h3>التوزيع حسب المرحلة التحريرية</h3>
+        <div class="bars" id="stageBars"></div>
+      </section>
+      <section class="panel">
+        <h3>التوزيع حسب تصنيف JCR</h3>
+        <div class="bars" id="quartileBars"></div>
+      </section>
+    </div>
+  </section>
+
+  <section id="manuscripts" class="sec">
+    <h2>المخطوطات المرفوعة حالياً — <span id="msCount">22</span> بحثاً</h2>
+    <p class="sub">بحث فوري في العنوان أو المجلة أو معرّف المخطوطة أو الملاحظات، مع تصفية المرحلة والتصنيف.</p>
+    <div class="controls">
+      <input type="search" id="msQ" aria-label="ابحث في المخطوطات" placeholder="ابحث بالعنوان أو المجلة أو المعرّف أو الملاحظات">
+    </div>
+    <div class="controls pills" id="stagePills" role="group" aria-label="تصفية المرحلة"></div>
+    <div class="controls pills" id="quartPills" role="group" aria-label="تصفية التصنيف"></div>
+    <p class="countLine" id="msShown" aria-live="polite"></p>
+    <div id="msList" class="cards"></div>
+    <p id="msEmpty" class="panel" hidden>لا توجد نتيجة مطابقة. غيّر كلمة البحث أو اختر «الكل».</p>
+  </section>
+
+  <section id="promotion" class="sec">
+    <h2>نقاط الترقية الأكاديمية — أستاذ مساعد ← أستاذ مشارك</h2>
+    <p class="sub" id="promoIntro"></p>
+    <div class="kpis four" id="promoWeights"></div>
+    <p class="disclaimer" id="promoDisclaimer"></p>
+    <section class="panel">
+      <h3>مقارنة التقدّم نحو 4.00 وحدات</h3>
+      <div class="bars progress" id="promoBars"></div>
+      <div class="kpis three" id="promoScenario"></div>
+      <div class="controls simActions">
+        <button type="button" id="simAll">اعتبار الكل مقبولاً</button>
+        <button type="button" id="simNone">مسح الاختيار</button>
+        <span class="note" id="simCount"></span>
+      </div>
+    </section>
+    <div id="simList" class="cards sim"></div>
+  </section>
+
+  <section id="published" class="sec">
+    <h2>تدقيق المنشورات (8 + 1)</h2>
+    <p class="sub" id="pubIntro"></p>
+    <div class="controls">
+      <input type="search" id="pubQ" aria-label="ابحث في المنشورات" placeholder="ابحث بالعنوان أو المجلة أو DOI">
+      <div class="pills" id="pubPills" role="group" aria-label="تصفية الفهرسة"></div>
+    </div>
+    <div id="pubList" class="cards"></div>
+    <p id="pubEmpty" class="panel" hidden>لا توجد نتيجة مطابقة. غيّر كلمة البحث أو اختر «الكل».</p>
+    <p class="sub" id="confNote"></p>
+  </section>
+
+  <section id="allowance" class="sec">
+    <h2 id="rules">حاسبة بدل التميّز العلمي — جامعة جازان، مايو 2025</h2>
+    <section class="panel" id="rulesPanel"></section>
+    <section class="panel calcPanel" id="sim">
+      <h3>حاسبة حصة بحث واحد</h3>
+      <p class="sub">محاكاة مشروطة باكتمال الأهلية. اختيار الفئة يعتمد على الترتيب الفعلي داخل التخصص، فلا يكفي Q1 لاختيار الفئة أ.</p>
+      <div class="cols">
+        <label>الفهرسة
+          <select id="db">
+            <option>SCIE</option>
+            <option>SSCI</option>
+            <option>ESCI</option>
+            <option>غير متحقق</option>
+          </select>
+        </label>
+        <label>فئة المجلة
+          <select id="rank">
+            <option value="30">أ · أعلى 10%</option>
+            <option value="20">ب · العُشر التالي</option>
+            <option value="10">ج · بقية المؤهلة</option>
+            <option value="">غير محددة</option>
+          </select>
+        </label>
+        <label>عدد المساهمين بمن فيهم أنت
+          <input id="authors" type="number" inputmode="numeric" min="1" step="1" value="1">
+        </label>
+        <label>النشر النهائي والانتساب وبقية الشروط
+          <select id="met">
+            <option value="unknown">قيد التحقق</option>
+            <option value="yes">جميعها مستوفاة</option>
+            <option value="no">شرط غير مستوفى</option>
+          </select>
+        </label>
+      </div>
+      <div class="calc" aria-live="polite">
+        <output id="pct">—</output>
+        <span id="msg">استكمل التحقق من الشروط.</span>
+      </div>
+      <small>الحاسبة لا تغيّر السجل ولا تحفظ المدخلات. القرار النهائي للجامعة.</small>
+    </section>
+  </section>
+
+  <section id="archive" class="sec">
+    <h2>الأرشيف</h2>
+    <details class="work" id="histBox">
+      <summary>أرشيف 11 سجلًا تحريريًا سابقًا من 2024 و2025</summary>
+      <div id="histList"></div>
+      <p class="note" id="histSource"></p>
+    </details>
+    <details class="work" id="draftBox">
+      <summary>خمس مسودات وبروتوكولات بحثية (من السجل المدقق)</summary>
+      <div id="draftList"></div>
+    </details>
+  </section>
+
+  <section id="sources" class="sec">
+    <h2>المراجع وأدلة التحقق</h2>
+    <section class="panel">
+      <ol class="refs" id="refs"></ol>
+      <p class="foot note" id="footNote"></p>
+    </section>
+  </section>
+</main>
+<script src="app.js" defer></script>
+</body>
+</html>
